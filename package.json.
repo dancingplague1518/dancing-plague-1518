@@ -1,0 +1,17 @@
+{
+  "name": "dancing-plague-1518-hyperframes",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "render": "node render.mjs",
+    "verify:ffmpeg": "ffmpeg -version"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "playwright": "^1.66.1"
+  }
+}
