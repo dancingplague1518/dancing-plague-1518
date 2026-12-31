@@ -1,0 +1,26 @@
+{
+  "name": "dancing-plague-1518-documentary",
+  "version": "2.0.0",
+  "entry": "index.html",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 40.0,
+  "totalFrames": 1200,
+  "format": "9:16",
+  "audio": {
+    "narration": "audio/narration.mp3",
+    "bgm": "audio/bgm.mp3",
+    "proceduralFallback": true,
+    "ducking": true
+  },
+  "scenes": [
+    { "id": "scene-1", "start": 0.0,  "end": 4.5,  "title": "Hook — Strasbourg, July 1518" },
+    { "id": "scene-2", "start": 4.5,  "end": 10.2, "title": "Frau Troffea Steps Out" },
+    { "id": "scene-3", "start": 10.2, "end": 16.0, "title": "Days Without Rest" },
+    { "id": "scene-4", "start": 16.0, "end": 22.5, "title": "The Crowd Grows" },
+    { "id": "scene-5", "start": 22.5, "end": 29.0, "title": "The Council's Stage & Musicians" },
+    { "id": "scene-6", "start": 29.0, "end": 34.5, "title": "Exhaustion & Chronicles" },
+    { "id": "scene-7", "start": 34.5, "end": 40.0, "title": "Modern Theories — Still Unsolved" }
+  ]
+}
