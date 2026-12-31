@@ -1,0 +1,257 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Dancing Plague of 1518</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div id="stage-wrapper">
+
+  <div id="viewport" class="aspect-9-16">
+
+    <svg style="position:absolute;width:0;height:0">
+
+      <defs>
+
+        <g id="rig-townsman">
+
+          <circle cx="0" cy="-125" r="42" fill="#d9a477"/>
+
+          <path d="M-42 -145 Q-35 -195 5 -180 Q45 -180 43 -140 L25 -155 L-25 -155Z" fill="#39251f"/>
+
+          <path d="M-55 -75 Q0 -110 55 -75 L75 65 L-75 65Z" fill="#7b2635" stroke="#291b20" stroke-width="8"/>
+
+          <path d="M-45 -60 L-100 30 M45 -60 L100 20" stroke="#d9a477" stroke-width="22" stroke-linecap="round"/>
+
+          <path d="M-35 60 L-55 145 M35 60 L55 145" stroke="#49342e" stroke-width="28" stroke-linecap="round"/>
+
+        </g>
+
+      </defs>
+
+    </svg>
+
+    <div id="scene-1" class="scene active">
+
+      <svg class="scene-svg cam-push-in" viewBox="0 0 1080 1920">
+
+        <defs>
+
+          <linearGradient id="bg1" x2="0" y2="1">
+
+            <stop stop-color="#111b30"/>
+
+            <stop offset="1" stop-color="#a35b36"/>
+
+          </linearGradient>
+
+        </defs>
+
+        <rect width="1080" height="1920" fill="url(#bg1)"/>
+
+        <circle cx="540" cy="480" r="180" fill="#e6a45c" opacity=".7"/>
+
+        <path d="M0 900 L180 580 340 850 540 490 760 850 920 600 1080 900V1920H0Z" fill="#382b30"/>
+
+        <g fill="#171923">
+
+          <path d="M0 850V620H180V850Z M200 850V520H380V850Z M700 850V550H900V850Z M920 850V650H1080V850Z"/>
+
+          <path d="M0 620L90 500 180 620 M200 520L290 400 380 520 M700 550L800 420 900 550"/>
+
+        </g>
+
+        <g class="dance-slow">
+
+          <use href="#rig-townsman"/>
+
+        </g>
+
+        <text x="540" y="240" text-anchor="middle" class="title-year">1518</text>
+
+        <text x="540" y="310" text-anchor="middle" class="title-city">STRASBOURG</text>
+
+      </svg>
+
+    </div>
+
+    <div id="scene-2" class="scene">
+
+      <svg class="scene-svg cam-pan-right" viewBox="0 0 1080 1920">
+
+        <rect width="1080" height="1920" fill="#252638"/>
+
+        <path d="M0 800L180 480 350 800 540 400 760 800 920 500 1080 800V1920H0Z" fill="#694737"/>
+
+        <rect y="800" width="1080" height="1120" fill="#49352e"/>
+
+        <g class="dance-fast"><use href="#rig-townsman"/></g>
+
+        <text x="540" y="270" text-anchor="middle" fill="#f4d9a2" font-size="64" font-weight="bold">IT BEGAN WITH ONE WOMAN</text>
+
+      </svg>
+
+    </div>
+
+    <div id="scene-3" class="scene">
+
+      <svg class="scene-svg cam-push-in" viewBox="0 0 1080 1920">
+
+        <rect width="1080" height="1920" fill="#171b2b"/>
+
+        <circle cx="540" cy="590" r="300" fill="none" stroke="#e6a45c" stroke-width="5" stroke-dasharray="18 20"/>
+
+        <g class="orbit-spin">
+
+          <circle cx="0" cy="-300" r="24" fill="#f0c869"/>
+
+        </g>
+
+        <text x="540" y="500" text-anchor="middle" class="counter-big">6 DAYS</text>
+
+        <g class="dance-frantic"><use href="#rig-townsman"/></g>
+
+        <text id="day-counter" x="540" y="300" text-anchor="middle" fill="#f0c869" font-size="70">DAY 1</text>
+
+      </svg>
+
+    </div>
+
+    <div id="scene-4" class="scene">
+
+      <svg class="scene-svg cam-zoom-out" viewBox="0 0 1080 1920">
+
+        <rect width="1080" height="1920" fill="#30202b"/>
+
+        <rect y="1100" width="1080" height="820" fill="#694735"/>
+
+        <path d="M0 850L180 500 350 850 540 430 760 850 920 520 1080 850Z" fill="#4b3540"/>
+
+        <g id="crowd-layer"></g>
+
+        <g class="dance-fast"><use href="#rig-townsman"/></g>
+
+        <text x="540" y="280" text-anchor="middle" fill="#f4d9a2" font-size="65">THE CROWD GREW</text>
+
+      </svg>
+
+    </div>
+
+    <div id="scene-5" class="scene">
+
+      <svg class="scene-svg cam-pan-right" viewBox="0 0 1080 1920">
+
+        <rect width="1080" height="1920" fill="#202638"/>
+
+        <rect y="1100" width="1080" height="820" fill="#553b32"/>
+
+        <circle cx="540" cy="550" r="220" fill="#e5a35d" opacity=".35"/>
+
+        <g class="musician-bob">
+
+          <use href="#rig-townsman" transform="translate(320 960) scale(.95)"/>
+
+        </g>
+
+        <g class="musician-bob-delay">
+
+          <use href="#rig-townsman" transform="translate(750 960) scale(.95)"/>
+
+        </g>
+
+        <text x="540" y="300" text-anchor="middle" fill="#f0c869" font-size="66">MUSIC AND CHAOS</text>
+
+      </svg>
+
+    </div>
+
+    <div id="scene-6" class="scene">
+
+      <svg class="scene-svg cam-tilt-up" viewBox="0 0 1080 1920">
+
+        <rect width="1080" height="1920" fill="#101522"/>
+
+        <circle cx="540" cy="500" r="250" fill="#8e3d35" opacity=".35"/>
+
+        <path d="M0 1250L1080 850V1920H0Z" fill="#30262b"/>
+
+        <text x="540" y="520" text-anchor="middle" fill="#f0c869" font-size="110" font-weight="bold">400?</text>
+
+        <text x="540" y="650" text-anchor="middle" fill="white" font-size="52">PEOPLE CAUGHT IN THE DANCE</text>
+
+      </svg>
+
+    </div>
+
+    <div id="scene-7" class="scene">
+
+      <svg class="scene-svg cam-zoom-out" viewBox="0 0 1080 1920">
+
+        <rect width="1080" height="1920" fill="#101725"/>
+
+        <circle cx="540" cy="650" r="260" fill="#e1a15d" opacity=".18"/>
+
+        <text x="540" y="570" text-anchor="middle" fill="#f0c869" font-size="95" font-weight="bold">THE MYSTERY</text>
+
+        <text x="540" y="720" text-anchor="middle" fill="white" font-size="58">REMAINS UNSOLVED</text>
+
+        <path d="M200 1000H880" stroke="#e1a15d" stroke-width="5"/>
+
+        <text x="540" y="1120" text-anchor="middle" fill="#f4d9a2" font-size="42">1518 — STRASBOURG</text>
+
+      </svg>
+
+    </div>
+
+    <div class="lighting-vignette"></div>
+
+    <div class="film-grain"></div>
+
+    <div id="flash-transition"></div>
+
+    <div id="subtitle-container">
+
+      <div id="subtitle-box"></div>
+
+    </div>
+
+    <div id="progress-bar">
+
+      <div id="progress-fill"></div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div id="controls">
+
+  <button id="play-btn">Play (with Audio)</button>
+
+  <button id="restart-btn">Restart</button>
+
+  <input id="scrubber" type="range" min="0" max="40" step="0.1" value="0">
+
+  <span id="time-display">0.0s / 40.0s</span>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+
+</html>
